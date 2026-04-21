@@ -1,0 +1,22 @@
+<main>
+    <div class="login-container">
+        
+        <h2>Login</h2>
+
+        <!-- Formulário -->
+        <form (submit)="onSubmit($event)">
+            
+            <!-- Campo de email -->
+            <label>E-MAIL</label>
+            <input type="email" placeholder="Digite seu email" [(ngModel)]="email" name="email" required>
+            
+            <!-- Campo de senha -->
+            <label>SENHA</label>
+            <input type="password" placeholder="Digite sua senha" [(ngModel)]="password" name="password" required>
+
+            <!-- Botão -->
+            <button type="submit">Entrar</button>
+
+        </form>
+    </div>
+</main>

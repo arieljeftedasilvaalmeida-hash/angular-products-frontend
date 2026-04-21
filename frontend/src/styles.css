@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Geologica:wght@300;400;500&display=swap');
+
+h1, h2 {
+  font-family: 'Fredoka One', cursive !important;
+  letter-spacing: 1px;
+}
+
+p, button, label {
+  font-family: 'Geologica', sans-serif;
+  line-height: 1.6;
+}
+
+input,
+textarea,
+select{
+  font-family: Arial, sans-serif;
+}
+
+:root {
+    --background-color: #0F172A;
+    --card-color: #1E293B;
+    --secondary-color: #3B82F6;
+    --destaque-color: #EF4444;
+    --text-color: #FFFFFF;
+}
+
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: var(--background-color);
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}

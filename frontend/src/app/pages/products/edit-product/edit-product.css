@@ -1,0 +1,122 @@
+/* página */
+.page {
+  min-height: 100vh;
+  width: 100%;
+  background-color: var(--background-color);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* card */
+.form-container {
+  background-color: var(--card-color);
+  padding: 40px 35px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 500px;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* título */
+h2 {
+  color: var(--text-color);
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* label */
+label {
+  color: var(--text-color);
+  font-size: 13px;
+}
+
+/* inputs */
+input,
+textarea,
+select {
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* foco */
+input:focus,
+textarea:focus,
+select:focus {
+  border: 2px solid var(--secondary-color);
+  box-shadow: 0 0 8px var(--secondary-color);
+}
+
+/* textarea maior */
+textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+/* botões */
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  gap: 10px;
+}
+
+/* botão base */
+button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* azul */
+.primary {
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+}
+
+.primary:hover {
+  background-color: #2563EB;
+  transform: scale(1.03);
+}
+
+/* vermelho */
+.danger {
+  background-color: var(--destaque-color);
+  color: var(--text-color);
+  color: #F9FAFB;
+}
+
+.danger:hover {
+  background-color: #DC2626;
+  transform: scale(1.03);
+}
+
+/* clique */
+button:active {
+  transform: scale(0.95);
+}
+
+/* responsivo */
+@media (max-width: 500px) {
+  .form-container {
+    padding: 25px 20px;
+    border-radius: 0px;
+  }
+}

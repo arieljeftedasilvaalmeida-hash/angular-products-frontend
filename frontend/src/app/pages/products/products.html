@@ -1,0 +1,49 @@
+<div class="page">
+
+  <div class="table-container">
+
+    <!-- Header -->
+    <div class="table-header">
+      <button class="back" (click)="voltarHome()">⤺</button>
+      <h2>LISTA DE PRODUTOS</h2>
+      <button class="novo" (click)="irParaCriar()">+ Novo</button>
+    </div>
+
+    <!-- Tabela -->
+    <div class="table-scroll">
+      <div class="table">
+
+        <!-- Cabeçalho -->
+        <div class="row header">
+          <div>Nome</div>
+          <div>Preço</div>
+          <div>Status</div>
+          <div>Edição</div>
+        </div>
+
+        <!-- Linhas -->
+        <div 
+          class="row" 
+          *ngFor="let product of products; let i = index"
+          [class.alt]="i % 2 === 0"
+        >
+          <div>{{ product.title }}</div>
+          <div>R$ {{ product.price }}</div>
+          <div>{{ product.status }}</div>
+
+          <div class="actions">
+            <button class="edit" (click)="editarProduto(product.id)">✏️</button>
+            <button class="delete" (click)="deletarProduto(product.id)">🗑️</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Sem produtos -->
+    <div *ngIf="products.length === 0" class="empty">
+      Nenhum produto encontrado
+    </div>
+
+  </div>
+</div>

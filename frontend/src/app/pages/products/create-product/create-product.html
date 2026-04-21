@@ -1,0 +1,37 @@
+<div class="page">
+  <div class="form-container">
+
+    <h2>CRIAR PRODUTO</h2>
+
+    <form (submit)="onSubmit($event)">
+
+      <label>Nome</label>
+      <input type="text" [(ngModel)]="title" name="title" required>
+
+      <label>Preço</label>
+      <input type="number" [(ngModel)]="price" name="price" required>
+
+      <label>Categoria</label>
+      <input type="text" [(ngModel)]="category" name="category">
+
+      <label>Descrição</label>
+      <textarea [(ngModel)]="description" name="description"></textarea>
+
+      <label>Imagem Base 64</label>
+      <input type="text" [(ngModel)]="imageBase64" name="imageBase64">
+
+      <label>Status</label>
+      <select [(ngModel)]="status" name="status">
+        <option value="ANUNCIADO">ANUNCIADO</option>
+        <option value="VENDIDO">VENDIDO</option>
+        <option value="DESATIVADO">DESATIVADO</option>
+      </select>
+
+      <div class="buttons">
+        <button class="primary" type="submit">Criar Produto</button>
+        <button class="danger" type="button" (click)="voltarLista()">Sair</button>
+      </div>
+
+    </form>
+  </div>
+</div>

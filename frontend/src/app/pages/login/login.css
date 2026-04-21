@@ -1,0 +1,94 @@
+/* Fundo da tela */
+main {
+  background-color: var(--background-color);
+  height: 100vh;
+  width: 100%;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Container do login */
+.login-container {
+  background-color: var(--card-color);
+  padding: 40px 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+/* Título */
+.login-container h2 {
+  color: var(--text-color);
+  margin-bottom: 30px;
+  font-size: 28px;
+  letter-spacing: 1px;
+}
+
+/* Label */
+label {
+  color: var(--text-color);
+  font-size: 13px;
+  text-align: left;
+}
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Inputs */
+input {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 2px solid transparent;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+/* Efeito ao focar */
+input:focus {
+  border: 2px solid var(--secondary-color);
+  box-shadow: 0 0 8px var(--secondary-color);
+}
+
+/* Botão */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover botão */
+button:hover {
+  background-color: #2563EB;
+  transform: scale(1.02);
+}
+
+/* Clique */
+button:active {
+  transform: scale(0.98);
+}
+
+/* Responsividade */
+@media (max-width: 500px) {
+  .login-container {
+    margin: 20px;
+    padding: 30px 20px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+}

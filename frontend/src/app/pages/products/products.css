@@ -1,0 +1,167 @@
+.page {
+  min-height: 100vh;
+  background-color: var(--background-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.table-container {
+  width: 100%;
+  max-width: 900px;
+  background-color: var(--card-color);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* HEADER FIXO */
+.table-header {
+  background: linear-gradient(to right, var(--secondary-color), #2563EB);
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+}
+
+.table-header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+/*rolagem X e Y*/
+.table-scroll {
+  overflow-x: auto;
+  overflow-y: auto;
+  max-height: 420px;
+}
+
+.table-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.295);
+  border-radius: 5px;
+}
+
+/* TABELA */
+.table {
+  width: 100%;
+  min-width: 600px;
+}
+
+/* linha */
+.row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  padding: 15px;
+  align-items: center;
+  color: var(--text-color);
+  border-bottom: 1px solid #334155;
+}
+
+/*cabeçalho da tabela*/
+.header {
+  background-color: #334155;
+  font-weight: bold;
+}
+
+/* alternância de cor */
+.alt {
+  background-color: #006aff63;
+}
+
+/* ações */
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* botão voltar */
+.back {
+  background: transparent;
+  border: none;
+  color: var(--text-color);
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* botão novo */
+.novo {
+  background-color: #16a34a;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* botões */
+button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* editar */
+.edit {
+  background-color: #22d3ee;
+}
+
+/* deletar */
+.delete {
+  background-color: var(--destaque-color);
+  color: white;
+}
+
+/* hover */
+button:hover {
+  transform: scale(1.1);
+}
+
+/* vazio */
+.empty {
+  text-align: center;
+  padding: 20px;
+  color: #9CA3AF;
+}
+
+/* RESPONSIVO */
+@media (max-width: 700px) {
+
+  .row {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    font-size: 12px;
+  }
+
+  .table-header {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    min-width: 600px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .table-header h2 {
+    font-size: 16px;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+  }
+
+  .table {
+    min-width: 600px;
+  }
+
+  button {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+
+}
